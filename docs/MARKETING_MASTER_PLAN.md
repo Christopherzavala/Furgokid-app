@@ -95,3 +95,14 @@ Para maximizar el CTR y bajar el CPM en Instagram Reels y Facebook, se utiliza u
   - ❌ Cero publicidad.
   - 🔔 Alertas de proximidad avanzadas (notificación cuando el furgón está a 1 km o 3 minutos).
   - 👥 Autorización ilimitada de tíos/abuelos delegados.
+
+---
+
+## 🌞 Expansión Estacional de Verano: FurgoKid Paseos & Eventos (Diciembre - Febrero)
+
+Para eliminar la caída de ingresos durante las vacaciones de verano cuando se suspende el año escolar lectivo:
+
+- **Módulo Paseos de Curso (Noviembre - Diciembre):** Marketplace donde las directivas de curso cotizan transporte para parcelas con piscina, parques temáticos y paseos de fin de año.
+- **Módulo Verano & Eventos (Enero - Febrero):** Habilitación de furgones para colonias de verano, campamentos de scouts y paseos a la playa.
+- **Monetización:** Comisión del 5% al 8% sobre reservas confirmadas + Rewarded Ads para furgones destacados + Pases diarios de seguimiento GPS para apoderados no registrados ($0.99 USD).
+- **Documentación Completa:** Ver [SPECIAL_TRIPS_EXPANSION_PLAN.md](file:///C:/Users/Stack/Desktop/Furgokid/docs/SPECIAL_TRIPS_EXPANSION_PLAN.md).
