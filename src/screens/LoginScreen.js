@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ActivityIndicator, Button, StyleSheet, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, Button, Image, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useAuth } from '../context/AuthContext';
 import toastService from '../services/toastService';
 
@@ -48,7 +48,11 @@ export default function LoginScreen({ navigation }) {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>FurgoKid</Text>
+      <Image
+        source={require('../../assets/images/logo-horizontal.png')}
+        style={styles.logo}
+        resizeMode="contain"
+      />
       <TextInput
         placeholder="Email"
         style={styles.input}
@@ -92,12 +96,10 @@ const styles = StyleSheet.create({
     padding: 20,
     justifyContent: 'center',
   },
-  title: {
-    fontSize: 32,
-    fontWeight: 'bold',
-    textAlign: 'center',
+  logo: {
+    width: '100%',
+    height: 70,
     marginBottom: 40,
-    color: '#f1c40f',
   },
   input: {
     borderBottomWidth: 1,
