@@ -18,12 +18,12 @@ export default {
     scheme: 'furgokid',
     version: '1.0.0',
     orientation: 'portrait',
-    icon: './assets/icon.png',
+    icon: './assets/images/icon-shield-van.png',
     userInterfaceStyle: 'light',
     splash: {
-      image: './assets/splash.png',
+      image: './assets/images/logo-horizontal.png',
       resizeMode: 'contain',
-      backgroundColor: '#ffffff',
+      backgroundColor: '#F8FAFC',
     },
     assetBundlePatterns: ['assets/**/*'],
     jsEngine: 'hermes',
@@ -37,8 +37,8 @@ export default {
     },
     android: {
       adaptiveIcon: {
-        foregroundImage: './assets/adaptive-icon.png',
-        backgroundColor: '#FFFFFF',
+        foregroundImage: './assets/images/icon-shield-van.png',
+        backgroundColor: '#0B1F3A',
       },
       package: 'com.furgokid.app',
       jsEngine: 'hermes',
@@ -59,7 +59,7 @@ export default {
       },
     },
     web: {
-      favicon: './assets/favicon.png',
+      favicon: './assets/images/icon-shield-van.png',
     },
     plugins: [
       [
