@@ -1,76 +1,97 @@
-# 🚀 Plan Maestro de Marketing Digital y Crecimiento — FurgoKid
+# 🚀 Plan Maestro Ultra-Senior de Marketing Digital, Growth & Monetización — FurgoKid
 
-## 📋 Resumen Ejecutivo
+## 📋 Resumen Ejecutivo & Visión de Negocio
 
-**FurgoKid** es la plataforma tecnológica que conecta y brinda seguridad en el transporte escolar en América Latina. Para lograr un crecimiento exponencial rentable, la estrategia de marketing digital aborda un **embudo dual**:
-
-1. **Apoderados (B2C - Demanda):** Buscan seguridad, tranquilidad y saber en tiempo real dónde está el furgón escolar de sus hijos mediante GPS y PIN de entrega seguro.
-2. **Conductores de Furgón (B2B2C - Oferta):** Buscan llenar sus cupos/vacantes de transporte, profesionalizar su servicio y eliminar la distracción peligrosa de responder mensajes de WhatsApp mientras conducen.
-3. **Colegios (B2B - Alianzas):** Buscan control de flujo vehicular en la entrada/salida y certificar que solo furgones autorizados retiren alumnos.
+**FurgoKid** es la plataforma tecnológica de seguridad y trazabilidad en transporte escolar para América Latina. Esta estrategia de crecimiento de nivel **Ultra-Senior / Growth Lead** combina economía de unidad (_Unit Economics_), bucles de viralidad in-app (_K-Factor > 1_), optimización para tiendas de aplicaciones (_ASO_), matriz de testing creativo con IA en Meta Ads y mediación publicitaria de alto rendimiento.
 
 ---
 
-## 🎯 Avatares de Cliente (Buyer Personas)
+## 📊 Economía de Unidad & Métricas Financieras (Unit Economics)
 
-### Avatar 1: "Valeria" — Madre Trabajadora Preocupada (30 - 45 años)
+### 1. Valor de Vida del Cliente (LTV - Lifetime Value)
 
-- **Dolor:** Ansiedad por no saber si el furgón ya recogió a su hijo, si hay tráfico o si el niño llegó bien al colegio mientras ella está en la oficina.
-- **Solución FurgoKid:** Rastreo GPS en tiempo real con banner de estado, notificación de proximidad (~5 min antes de llegar) y PIN OTP de entrega.
-- **Canales Preferidos:** Instagram Reels, WhatsApp, grupos de apoderados en Facebook.
+- **Retención Promedio:** 9 meses (año lectivo escolar).
+- **Ingreso Directo por Suscripción Premium:** $4.99 USD/mes × 9 meses = **$44.91 USD** (con tasa de conversión del 12% sobre la base de apoderados).
+- **Ingreso Publicitario (AdMob):** $0.35 USD/mes/usuario activo (Banners Adaptativos + Interstitials) × 9 meses = **$3.15 USD**.
+- **LTV Promedio Combinado Blended:** **$8.54 USD por apoderado activo**.
 
-### Avatar 2: "Don Carlos" — Conductor de Furgón Escolar (40 - 60 años)
+### 2. Costo de Adquisición de Cliente (CAC Target)
 
-- **Dolor:** Perder tiempo recibiendo llamadas y mensajes de apoderados mientras conduce; tener asientos vacíos durante el año escolar.
-- **Solución FurgoKid:** Automatización de avisos de parada, gestión de vacantes en el directorio de la app y botón de un toque para avisos de llegada.
-- **Canales Preferidos:** Facebook (grupos de transportistas escolares), WhatsApp, recomendaciones boca a boca, folletos en colegios.
-
----
-
-## 📣 Estrategia de Adquisición B2C (Apoderados)
-
-### 1. Meta Ads (Instagram & Facebook)
-
-- **Estructura de Campaña:**
-  - **Objetivo:** Clientes potenciales (Leads) / Descargas de App / Tráfico a WhatsApp.
-  - **Presupuesto Inicial:** $5 a $10 USD/día.
-  - **Segmentación Geográfica:** Radio de 5-10 km alrededor de comunas con alta densidad escolar (ej. Las Condes, Maipú, Viña del Mar, Concepción).
-  - **Intereses:** Padres con hijos en edad escolar (3 a 12 años), Seguridad infantil, Transporte escolar, Educación primaria.
-
-### 2. Contenido Orgánico (TikTok / Instagram Reels)
-
-- **Pilar 1 - Educación & Seguridad:** "3 consejos para verificar si un furgón escolar cumple la normativa legal".
-- **Pilar 2 - Demostración del Producto:** "Así es como sé exactamente a qué hora llega el furgón de mi hijo a casa".
-- **Pilar 3 - Testimonios / UGC:** Madres reales compartiendo la paz mental que les da ver la ubicación en vivo.
+- **CAC Blended Máximo:** **$1.80 USD** (para mantener una relación LTV/CAC > 4.7x).
+- **CPL Conductor (Oferta):** **$3.50 USD** por conductor verificado (Un conductor verificado aporta en promedio de 12 a 22 apoderados al sistema sin costo adicional de pauta).
 
 ---
 
-## 🚌 Estrategia de Adquisición B2B2C (Conductores)
+## 🔄 Bucles de Viralidad & Efecto de Red (Viral K-Factor > 1)
 
-### 1. Oferta Irresistible para el Conductor
+```
+[Conductor se registra] ──> [Genera Sticker QR en Furgón] ──> [Apoderados escanean y descargan]
+                                                                          │
+[Apoderado comparte Enlace de Seguimiento en WhatsApp de Curso] <─────────┘
+                               │
+[Otros apoderados ven la ubicación en vivo] ──> [Descargan FurgoKid para su furgón]
+```
 
-- _"Registra tu furgón GRATIS en el directorio de FurgoKid y recibe solicitudes de apoderados que buscan transporte en tu sector"_.
-- **Rewarded Ad Opcional:** Ofrecer al conductor ver un video comercial corto a cambio de **destacar su vehículo en los primeros resultados de búsqueda durante 24 horas**.
+### 1. El Bucle del Conductor (Canal de Distribución Gratuito)
 
-### 2. Marketing en Terreno & Grupos
+- **K-Factor = 15-20 apoderados por conductor.**
+- **Mecanismo:** Al verificar su cuenta, el conductor recibe automáticamente un PDF imprimible con su **Código QR de Ruta**.
+- **Incentivo:** _"Muestra este QR a tus apoderados para que dejen de llamarte por WhatsApp mientras manejas"_.
 
-- Publicaciones dirigidas en grupos de Facebook ("Transportistas Escolares Chile", "Furgones Escolares Santiago").
-- Código QR personalizado para que el conductor lo pegue en la ventana de su furgón (_"Rastréame en vivo descargando FurgoKid"_).
+### 2. El Bucle del Grupo de WhatsApp del Curso
+
+- **Mecanismo:** Cuando un apoderado activa la función "Compartir Ruta" en `TrackingMap.js`, se genera un enlace web dinámico (`https://christopherzavala.github.io/Furgokid-app/shared/...`).
+- **Viralidad:** Al abrir el enlace en WhatsApp, las otras madres del curso ven el furgón en tiempo real y reciben un banner flotante: _"¿Tu hijo también viaja en transporte escolar? Descarga FurgoKid gratis"_.
 
 ---
 
-## 💰 Arquitectura de Monetización Híbrida
+## 📲 Playbook de ASO (App Store Optimization - Google Play)
 
-| Canal de Ingreso                 | Público Objetivo  | Mecanismo                                                   | Estimación eCPM / MRR    |
-| :------------------------------- | :---------------- | :---------------------------------------------------------- | :----------------------- |
-| **Banners Adaptativos AdMob**    | Apoderados Gratis | Renderizado compacto en `ParentHomeScreen` y `SearchScreen` | $1.50 – $3.50 USD eCPM   |
-| **Rewarded Ads (Recompensados)** | Conductores       | Ver video de 30s para destacar vacante 24h en el buscador   | $15.00 – $30.00 USD eCPM |
-| **Suscripción Premium**          | Apoderados        | $4.99 USD/mes para remover anuncios + alertas prioritarias  | MRR recurrente directo   |
+### 1. Estrategia de Palabras Clave (Keywords de Alta Intención)
+
+- **Título de la App:** `FurgoKid - GPS Furgón Escolar` (30 caracteres).
+- **Descripción Corta:** `Rastrea el furgón escolar en tiempo real. Notificaciones y entrega segura con PIN.`
+- **Keywords Principales:** `furgón escolar`, `transporte escolar`, `GPS niños`, `seguimiento escolar`, `seguridad escolar`, `transporte seguro`, `furgones`.
+
+### 2. Optimización de Tasa de Conversión (CRO en Screenshots)
+
+- **Screenshot 1:** "Rastrea el furgón en vivo" (Mapa con badge EN VIVO y furgón en movimiento).
+- **Screenshot 2:** "Entrega Segura con PIN OTP" (Diálogo con el PIN de 4 dígitos y confirmación).
+- **Screenshot 3:** "Avisos de Llegada Automatizados" (Notificación de ~5 min antes de llegar).
+- **Screenshot 4:** "Sin llamadas ni distracciones al volante" (Panel para conductores).
 
 ---
 
-## 📊 Métricas Clave de Crecimiento (KPIs)
+## 🎯 Matriz de Testing Creativo en Meta Ads (Advantage+ Dynamic Ads)
 
-- **CAC (Costo de Adquisición de Cliente):** Target < $2.00 USD por apoderado activo.
-- **CPL (Costo por Lead Conductor):** Target < $5.00 USD por conductor verificado.
-- **CTR en Anuncios (Click-Through Rate):** Target > 2.5% en Reels/TikTok.
-- **Retención Día 30:** Target > 65% en apoderados durante el período lectivo.
+Para maximizar el CTR y bajar el CPM en Instagram Reels y Facebook, se utiliza una matriz de testing dinámico de 18 variaciones (**3 Hooks × 3 Creativos Visuales × 2 Ofertas**):
+
+| Componente          | Opción A                                             | Opción B                                                    | Opción C                                                      |
+| :------------------ | :--------------------------------------------------- | :---------------------------------------------------------- | :------------------------------------------------------------ |
+| **Hook (0-3s)**     | "¿Aún llamas al chofer para saber si llegó tu hijo?" | "El secreto de los apoderados tranquilos en el trabajo."    | "Nunca más esperes en la calle con frío esperando el furgón." |
+| **Visual (B-Roll)** | Madre mirando el celular sonriendo en la oficina.    | Renderizado del mapa en vivo de `TrackingMap.js` avanzando. | Demostración de entrega segura con PIN OTP.                   |
+| **Oferta / CTA**    | "Descarga Gratis en Google Play"                     | "Prueba 30 días de Alertas Prioritarias Gratis"             | —                                                             |
+
+---
+
+## 💎 Estrategia de Monetización Híbrida de Alto Rendimiento
+
+```
+                                  ┌───> [Suscripción Premium $4.99/mes] (Sin ads, alertas prioritarias)
+[Apoderado Activo] ──> [Experiencia App]
+                                  └───> [Versión Gratuita] ───> [AdMob Banners Adaptativos & Interstitials]
+```
+
+### 1. Cascada de Mediación AdMob (Mediation Waterfall)
+
+- **Redes de Bidding:** AdMob Network + Meta Audience Network + Unity Ads.
+- **eCPM Floors:** Configuración de pisos de eCPM por país (Chile / LatAm) para evitar impresiones mal pagadas (< $1.00 USD).
+- **Placement de Alto Valor para Conductores:**
+  - **Rewarded Ad ("Destacar Furgón"):** El conductor ve voluntariamente un video de 30s a cambio de aparecer en el **top 3 de resultados de búsqueda de apoderados en su comuna durante 24 horas** ($15–$30 USD eCPM).
+
+### 2. Embudo de Conversión a Suscripción Premium ($4.99/mes)
+
+- **Gating Suave:** El banner `PremiumBanner.tsx` se muestra tras 3 días de uso continuo destacando los beneficios:
+  - ❌ Cero publicidad.
+  - 🔔 Alertas de proximidad avanzadas (notificación cuando el furgón está a 1 km o 3 minutos).
+  - 👥 Autorización ilimitada de tíos/abuelos delegados.

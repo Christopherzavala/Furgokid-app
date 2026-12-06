@@ -104,8 +104,15 @@ console.warn = (...args: unknown[]) => {
   if (!shouldSilenceMessage(args)) originalConsole.warn.apply(console, args);
 };
 
-// Keep console.error so test failures remain visible
+// Keep console.error so test failures remain visible, silencing react act warnings
 console.error = (...args: unknown[]) => {
+  if (
+    typeof args[0] === 'string' &&
+    (args[0].includes('was not wrapped in act') ||
+      args[0].includes('The current testing environment is not configured to support act'))
+  ) {
+    return;
+  }
   originalConsole.error.apply(console, args);
 };
 
