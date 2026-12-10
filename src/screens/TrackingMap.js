@@ -10,6 +10,7 @@ import {
   Linking,
   Modal,
   ScrollView,
+  Share,
   StyleSheet,
   Text,
   TextInput,
@@ -664,12 +665,27 @@ const TrackingMap = ({ route, navigation }) => {
             )}
 
             {activeOtpInfo && countdown !== null && (
-              <View style={styles.otpDisplayBox}>
-                <Text style={styles.otpPinText}>PIN: {activeOtpInfo.pin}</Text>
+              <TouchableOpacity
+                style={styles.otpDisplayBox}
+                onPress={async () => {
+                  try {
+                    await Share.share({
+                      message: `PIN de Entrega Segura FurgoKid para retirar al estudiante: ${activeOtpInfo.pin}`,
+                    });
+                  } catch {
+                    // no-op
+                  }
+                }}
+                accessible={true}
+                accessibilityLabel="Compartir PIN OTP por WhatsApp"
+                accessibilityRole="button"
+              >
+                <Text style={styles.otpPinText}>PIN: {activeOtpInfo.pin} 📲</Text>
                 <Text style={styles.otpExpiryText}>
-                  Expira en {Math.floor(countdown / 60)}:{('0' + (countdown % 60)).slice(-2)}
+                  Toca para compartir • Expira en {Math.floor(countdown / 60)}:
+                  {('0' + (countdown % 60)).slice(-2)}
                 </Text>
-              </View>
+              </TouchableOpacity>
             )}
           </View>
         )}

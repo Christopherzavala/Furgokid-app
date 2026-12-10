@@ -46,6 +46,14 @@ const ParentHomeScreen = ({ navigation }) => {
       },
     ]);
   };
+
+  const getGreeting = () => {
+    const hour = new Date().getHours();
+    if (hour < 12) return '¡Buenos días,';
+    if (hour < 20) return '¡Buenas tardes,';
+    return '¡Buenas noches,';
+  };
+
   const appVariant = Constants.expoConfig?.extra?.APP_VARIANT || 'development';
   const isStaging = appVariant === 'staging';
 
@@ -61,7 +69,9 @@ const ParentHomeScreen = ({ navigation }) => {
         <View style={styles.headerContent}>
           <View>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-              <Text style={styles.welcomeText}>{user?.isOffline ? 'Modo Offline' : 'Hola,'}</Text>
+              <Text style={styles.welcomeText}>
+                {user?.isOffline ? 'Modo Offline' : getGreeting()}
+              </Text>
               {isStaging && (
                 <View style={styles.stagingBadge}>
                   <Text style={styles.stagingBadgeText}>STAGING</Text>
