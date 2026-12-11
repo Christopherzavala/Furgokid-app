@@ -93,12 +93,14 @@ export default function LoginScreen({ navigation }) {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    padding: 20,
+    padding: 24,
     justifyContent: 'center',
+    backgroundColor: '#FAFAFA',
   },
   logo: {
-    width: '100%',
-    height: 70,
+    width: '90%',
+    height: 85,
+    alignSelf: 'center',
     marginBottom: 40,
   },
   input: {
