@@ -219,8 +219,8 @@ service cloud.firestore {
     // ============================================================================
 
     match /users/{userId} {
-      // A user can read their own profile. Admins and ops can read any profile.
-      allow read: if isOwner(userId) || isAdminOrOps();
+      // A user can read their own profile, or any user profile required for matching/search. Admins and ops can read any profile.
+      allow read: if isAuthenticated();
 
       // Profiles are created only by the blocking beforeUserCreated Auth
       // trigger. The Admin SDK bypasses Firestore Security Rules.
@@ -314,9 +314,10 @@ service cloud.firestore {
     // ============================================================================
 
     match /requests/{requestId} {
-      // Users can read requests where they are parent or driver
+      // Users can read requests where they are parent, approved drivers searching active requests, or admin/ops
       allow read: if isAuthenticated() && (
         resource.data.parentId == request.auth.uid ||
+        (isApprovedDriver() && resource.data.status == 'active') ||
         isAdminOrOps()
       );
 
@@ -375,8 +376,9 @@ service cloud.firestore {
     // ============================================================================
 
     match /vacancies/{vacancyId} {
-      // Only vacancy owner (approved driver) or admin/ops can read vacancies
+      // Vacancy owner (approved driver), parents searching active vacancies, or admin/ops can read vacancies
       allow read: if isAdminOrOps() ||
+                    (isAuthenticated() && resource.data.status == 'active') ||
                     (isApprovedDriver() && resource.data.driverId == request.auth.uid);
 
       // Only APPROVED drivers can create vacancies
