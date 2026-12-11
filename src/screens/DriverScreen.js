@@ -169,7 +169,7 @@ const DriverScreen = ({ navigation }) => {
           onPress={() => navigation.navigate('FleetDriverAssignment')}
         >
           <Ionicons name="people" size={20} color="#fff" />
-          <Text style={styles.opsButtonText}>Gestión de Arriendo / Reemplazos</Text>
+          <Text style={styles.opsButtonText}>Conductor del Día / Reemplazo</Text>
         </TouchableOpacity>
 
         <TouchableOpacity
