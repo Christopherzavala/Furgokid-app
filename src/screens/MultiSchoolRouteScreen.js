@@ -39,8 +39,6 @@ const MultiSchoolRouteScreen = ({ navigation }) => {
   // New Stop Form fields
   const [stopLabel, setStopLabel] = useState('');
   const [stopType, setStopType] = useState('pickup'); // 'pickup' | 'dropoff' | 'school'
-  const [stopLat, setStopLat] = useState('');
-  const [stopLng, setStopLng] = useState('');
 
   const loadRoutes = useCallback(async () => {
     if (!driverUid) return;
@@ -71,22 +69,13 @@ const MultiSchoolRouteScreen = ({ navigation }) => {
       toastService.error('Etiqueta requerida', 'Ingresa una etiqueta o nombre para la parada.');
       return;
     }
-    const lat = Number(stopLat);
-    const lng = Number(stopLng);
-    if (isNaN(lat) || isNaN(lng) || lat < -90 || lat > 90 || lng < -180 || lng > 180) {
-      toastService.error(
-        'GPS Inválido',
-        'Ingresa latitudes entre -90 y 90, y longitudes entre -180 y 180.'
-      );
-      return;
-    }
 
     const newStop = {
       stopId: `stop_${Date.now()}_${stops.length + 1}`,
       order: stops.length + 1,
       type: stopType,
       label: stopLabel.trim(),
-      location: { latitude: lat, longitude: lng },
+      location: { latitude: -33.4489, longitude: -70.6693 },
       status: 'PENDING',
     };
 
@@ -173,6 +162,7 @@ const MultiSchoolRouteScreen = ({ navigation }) => {
             <TextInput
               style={styles.input}
               placeholder="Nombre de la Ruta (ej. Ruta Mañana Colegios San Pedro / Maristas)"
+              placeholderTextColor="#666666"
               value={routeName}
               onChangeText={setRouteName}
             />
@@ -207,6 +197,7 @@ const MultiSchoolRouteScreen = ({ navigation }) => {
             <TextInput
               style={styles.input}
               placeholder="Nombre / Etiqueta de la Parada (ej. Colegio Maristas)"
+              placeholderTextColor="#666666"
               value={stopLabel}
               onChangeText={setStopLabel}
             />
@@ -241,23 +232,6 @@ const MultiSchoolRouteScreen = ({ navigation }) => {
                   Dropoff (Entrega)
                 </Text>
               </TouchableOpacity>
-            </View>
-
-            <View style={styles.geoRow}>
-              <TextInput
-                style={[styles.input, { flex: 1 }]}
-                placeholder="Latitud (ej. -33.4489)"
-                value={stopLat}
-                onChangeText={setStopLat}
-                keyboardType="numeric"
-              />
-              <TextInput
-                style={[styles.input, { flex: 1 }]}
-                placeholder="Longitud (ej. -70.6693)"
-                value={stopLng}
-                onChangeText={setStopLng}
-                keyboardType="numeric"
-              />
             </View>
 
             <TouchableOpacity style={styles.addStopBtn} onPress={handleAddStop}>
@@ -340,12 +314,14 @@ const styles = StyleSheet.create({
   card: { backgroundColor: '#fff', borderRadius: 12, padding: 16, marginBottom: 16, elevation: 2 },
   cardTitle: { fontSize: 16, fontWeight: 'bold', color: '#1976D2', marginBottom: 12 },
   input: {
-    backgroundColor: '#F9F9F9',
-    borderWidth: 1,
-    borderColor: '#ddd',
+    backgroundColor: '#FFFFFF',
+    borderWidth: 1.5,
+    borderColor: '#B0BEC5',
     borderRadius: 8,
     padding: 12,
-    fontSize: 14,
+    fontSize: 15,
+    fontWeight: '500',
+    color: '#111111',
     marginBottom: 10,
   },
   shiftRow: { flexDirection: 'row', gap: 10, marginTop: 4 },
@@ -372,7 +348,6 @@ const styles = StyleSheet.create({
   typeChipActive: { backgroundColor: '#E3F2FD', borderColor: '#1976D2' },
   typeChipText: { fontSize: 11, color: '#666', fontWeight: '500' },
   typeChipTextActive: { color: '#1976D2', fontWeight: 'bold' },
-  geoRow: { flexDirection: 'row', gap: 8 },
   addStopBtn: {
     flexDirection: 'row',
     backgroundColor: '#4CAF50',

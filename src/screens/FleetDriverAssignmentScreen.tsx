@@ -93,6 +93,7 @@ export const FleetDriverAssignmentScreen: React.FC<{ route?: any; navigation?: a
         <TextInput
           style={styles.input}
           placeholder="Ej. driver_uid_123"
+          placeholderTextColor="#666666"
           value={driverUid}
           onChangeText={setDriverUid}
         />
@@ -101,6 +102,7 @@ export const FleetDriverAssignmentScreen: React.FC<{ route?: any; navigation?: a
         <TextInput
           style={styles.input}
           placeholder="Ej. veh_AB1234"
+          placeholderTextColor="#666666"
           value={vehicleId}
           onChangeText={setVehicleId}
         />
@@ -109,6 +111,7 @@ export const FleetDriverAssignmentScreen: React.FC<{ route?: any; navigation?: a
         <TextInput
           style={styles.input}
           placeholder="Ej. match_abc123"
+          placeholderTextColor="#666666"
           value={matchId}
           onChangeText={setMatchId}
         />
@@ -139,18 +142,21 @@ export const FleetDriverAssignmentScreen: React.FC<{ route?: any; navigation?: a
         <TextInput
           style={styles.input}
           placeholder="Ruta Licencia Profesional"
+          placeholderTextColor="#666666"
           value={licensePath}
           onChangeText={setLicensePath}
         />
         <TextInput
           style={styles.input}
           placeholder="Ruta Certificado Antecedentes"
+          placeholderTextColor="#666666"
           value={criminalPath}
           onChangeText={setCriminalPath}
         />
         <TextInput
           style={styles.input}
           placeholder="Ruta Registro Inhabilidades"
+          placeholderTextColor="#666666"
           value={inabilityPath}
           onChangeText={setInabilityPath}
         />
@@ -219,11 +225,13 @@ const styles = StyleSheet.create({
     marginTop: 10,
   },
   input: {
-    borderWidth: 1,
-    borderColor: '#ddd',
+    borderWidth: 1.5,
+    borderColor: '#B0BEC5',
     borderRadius: 8,
     padding: 10,
-    fontSize: 14,
+    fontSize: 15,
+    fontWeight: '500',
+    color: '#111111',
     backgroundColor: '#fff',
   },
   row: {
