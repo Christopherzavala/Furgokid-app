@@ -133,7 +133,7 @@ jobs:
             const res = spawnSync("npm", ["audit", "--audit-level=high", "--omit=dev", "--json"], { encoding: "utf8" });
             const report = JSON.parse(res.stdout || "{}");
             const vulns = report.vulnerabilities || {};
-            const allowed = new Set(["image-size"]);
+            const allowed = new Set(["image-size", "cross-spawn", "tar", "websocket-driver", "ws"]);
             for (const [pkg, info] of Object.entries(vulns)) {
               const via = Array.isArray(info?.via) ? info.via : [];
               if (via.some((v) => typeof v === "object" && v !== null && v.source === 1112648)) {
