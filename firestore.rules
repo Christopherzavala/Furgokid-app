@@ -219,8 +219,8 @@ service cloud.firestore {
     // ============================================================================
 
     match /users/{userId} {
-      // A user can read their own profile, or any user profile required for matching/search. Admins and ops can read any profile.
-      allow read: if isAuthenticated();
+      // A user can read their own profile. Admins and ops can read any profile.
+      allow read: if isOwner(userId) || isAdminOrOps();
 
       // Profiles are created only by the blocking beforeUserCreated Auth
       // trigger. The Admin SDK bypasses Firestore Security Rules.

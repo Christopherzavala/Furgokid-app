@@ -115,22 +115,6 @@ export default function SearchScreen({ navigation }) {
     const startedAt = Date.now();
     analyticsService.trackSearchAttempt(role, filterZone, filterSchedule);
 
-    const getCachedUserProfile = async (uid) => {
-      if (!uid) return null;
-      const cache = userProfileCacheRef.current;
-      if (cache.has(uid)) return cache.get(uid);
-
-      try {
-        const userDoc = await getDoc(doc(db, 'users', uid));
-        const data = userDoc.exists() ? userDoc.data() : null;
-        cache.set(uid, data);
-        return data;
-      } catch {
-        cache.set(uid, null);
-        return null;
-      }
-    };
-
     const run = async () => {
       setLoading(true);
       try {
@@ -145,7 +129,7 @@ export default function SearchScreen({ navigation }) {
           );
           const querySnapshot = await getDocs(q);
 
-          const eligible = querySnapshot.docs
+          const matchedVacancies = querySnapshot.docs
             .map((docSnap) => ({ id: docSnap.id, ...docSnap.data() }))
             .filter((vacancy) => {
               const scheduleMatch =
@@ -153,21 +137,16 @@ export default function SearchScreen({ navigation }) {
                 vacancy.schedule === 'Ambas' ||
                 vacancy.schedule === filterSchedule;
               return scheduleMatch;
-            });
-
-          // Evita N+1 secuencial: cargar perfiles en paralelo
-          const userDocs = await Promise.all(
-            eligible.map(async (vacancy) => {
-              return getCachedUserProfile(vacancy.driverId);
             })
-          );
-
-          const matchedVacancies = eligible
-            .map((vacancy, index) => ({
+            .map((vacancy) => ({
               ...vacancy,
-              driverData: userDocs[index],
-            }))
-            .filter((v) => v.driverData);
+              driverData: {
+                displayName: vacancy.driverName || 'Conductor',
+                whatsapp: vacancy.driverPhone || '',
+                vehicleModel: vacancy.vehicleModel || '',
+                licensePlate: vacancy.licensePlate || '',
+              },
+            }));
 
           finalMatches = matchedVacancies;
         }
@@ -180,7 +159,7 @@ export default function SearchScreen({ navigation }) {
           );
           const querySnapshot = await getDocs(q);
 
-          const eligible = querySnapshot.docs
+          const matchedRequests = querySnapshot.docs
             .map((docSnap) => ({ id: docSnap.id, ...docSnap.data() }))
             .filter((request) => {
               const scheduleMatch =
@@ -188,20 +167,14 @@ export default function SearchScreen({ navigation }) {
                 request.schedule === 'Ambas' ||
                 request.schedule === filterSchedule;
               return scheduleMatch;
-            });
-
-          const userDocs = await Promise.all(
-            eligible.map(async (request) => {
-              return getCachedUserProfile(request.parentId);
             })
-          );
-
-          const matchedRequests = eligible
-            .map((request, index) => ({
+            .map((request) => ({
               ...request,
-              parentData: userDocs[index],
-            }))
-            .filter((r) => r.parentData);
+              parentData: {
+                displayName: request.parentName || 'Apoderado',
+                whatsapp: request.parentPhone || '',
+              },
+            }));
 
           finalMatches = matchedRequests;
         }
